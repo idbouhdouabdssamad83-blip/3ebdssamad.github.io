@@ -1,0 +1,31 @@
+body{
+    margin:auto;
+    margin-top: 10%;
+    width: 50%;
+    }
+    
+    div{
+    margin: auto;
+    padding: 40px;
+    padding-top: 20px;
+    background-color: rgb(207, 255, 250);
+    border: 2px solid;
+    border-radius: 12px;
+    border-color: rgb(239, 238, 238)
+    }
+    h1{
+        color: #d60322;
+        font-family: sans-serif;
+       text-align: center;
+       margin-top: 0%;
+       font-size:32px;
+    }
+    h3{
+        color: #027063;
+        font-family: sans-serif;
+        font-size:22px;
+    }
+    fieldset{
+        border: 2px dotted;
+        border-color: #d60322;
+    }
